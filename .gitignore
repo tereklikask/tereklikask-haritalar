@@ -1,0 +1,3 @@
+.DS_Store
+# Harita dosyaları repoya değil, sürümlere (GitHub Releases) eklenir
+*.pmtiles

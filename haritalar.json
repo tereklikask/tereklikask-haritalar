@@ -1,0 +1,14 @@
+{
+  "surum": 1,
+  "haritalar": [
+    {
+      "id": "trakya-istanbul",
+      "ad": "Trakya ve İstanbul",
+      "aciklama": "Edirne'den Kocaeli'ye, Istrancalar ve Marmara'nın kuzeyi",
+      "tarih": "2026-12-03",
+      "url": "https://github.com/tereklikask/tereklikask-haritalar/releases/download/trakya-istanbul-2026-12-03/trakya-istanbul.pmtiles",
+      "boyut": 215601541,
+      "sha256": "46afd010a03a64184c8d07dee66732e89b52203fb3c163624b1d5b626f75e80a"
+    }
+  ]
+}
